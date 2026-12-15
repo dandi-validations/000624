@@ -1,0 +1,79 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:20:51,596 [    INFO] Validating 46 files
+2026-12-15 02:20:59,938 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:21:00,744 [    INFO] [1/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-n5g9s7_image.nwb: 2 issues
+2026-12-15 02:21:00,863 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:21:00,887 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:21:01,239 [    INFO] [2/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-10z48pa_image.nwb: 2 issues
+2026-12-15 02:21:01,303 [    INFO] [3/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-1vnvq86_image.nwb: 2 issues
+2026-12-15 02:21:01,383 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:21:01,580 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:21:01,595 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:21:01,813 [    INFO] [4/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-v56xyv_image.nwb: 2 issues
+2026-12-15 02:21:02,065 [    INFO] [5/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-1xl94wt_image.nwb: 2 issues
+2026-12-15 02:21:02,068 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:21:02,196 [    INFO] [6/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-ogozfz_image.nwb: 2 issues
+2026-12-15 02:21:02,569 [    INFO] [7/46] sub-Rat9/sub-Rat9_ses-20221215T120000_behavior.nwb: 3 issues
+2026-12-15 02:21:02,565 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:21:02,654 [    INFO] [8/46] sub-Rat10/sub-Rat10_ses-20221215T120000_behavior.nwb: 2 issues
+2026-12-15 02:21:03,170 [    INFO] [9/46] sub-Rat5/sub-Rat5_ses-20220810T120000_behavior.nwb: 3 issues
+2026-12-15 02:21:03,225 [    INFO] [10/46] sub-Rat4/sub-Rat4_ses-20220530T120000_behavior.nwb: 2 issues
+2026-12-15 02:21:03,307 [    INFO] [11/46] sub-Rat2/sub-Rat2_ses-20220429T120000_behavior.nwb: 3 issues
+2026-12-15 02:21:03,539 [    INFO] [12/46] sub-Rat3/sub-Rat3_ses-20220530T120000_behavior.nwb: 2 issues
+2026-12-15 02:21:04,364 [    INFO] [13/46] sub-Rat8/sub-Rat8_ses-20221220T120000_behavior.nwb: 3 issues
+2026-12-15 02:21:04,514 [    INFO] [14/46] sub-Rat7/sub-Rat7_ses-20221220T120000_behavior.nwb: 3 issues
+2026-12-15 02:21:04,521 [    INFO] [15/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-ocvr7w_image.nwb: 2 issues
+2026-12-15 02:21:04,616 [    INFO] [16/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-1fu2bxj_image.nwb: 2 issues
+2026-12-15 02:21:05,227 [    INFO] [17/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-1nzpgz3_image.nwb: 2 issues
+2026-12-15 02:21:05,281 [    INFO] [18/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-1n298b2_image.nwb: 2 issues
+2026-12-15 02:21:05,531 [    INFO] [19/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-8w20wz_image.nwb: 2 issues
+2026-12-15 02:21:05,660 [    INFO] [20/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-l5a7yv_image.nwb: 2 issues
+2026-12-15 02:21:05,692 [    INFO] [21/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-10z48pa_image/2d9cf94b-6fc8-4f33-a260-3e68964e218a_external_file_0.avi: OK
+2026-12-15 02:21:05,822 [    INFO] [22/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-n5g9s7_image/8ae2af5d-7300-41a4-9677-7b034daedacc_external_file_0.avi: OK
+2026-12-15 02:21:06,236 [    INFO] [23/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-1egiah6_image.nwb: 2 issues
+2026-12-15 02:21:06,306 [    INFO] [24/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-rufbb4_image.nwb: 2 issues
+2026-12-15 02:21:06,346 [    INFO] [25/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-v56xyv_image/7d6ca5c5-dad6-488d-bd4f-2ebe58ff5960_external_file_0.avi: OK
+2026-12-15 02:21:06,479 [    INFO] [26/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-1xl94wt_image/c8a137e4-5d06-4a5c-83a4-e95c81b74a52_external_file_0.avi: OK
+2026-12-15 02:21:06,537 [    INFO] [27/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-nh21tz_image.nwb: 2 issues
+2026-12-15 02:21:06,645 [    INFO] [28/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-ogozfz_image/1219c13c-0cfc-405c-8b4e-15fc9d5712ab_external_file_0.avi: OK
+2026-12-15 02:21:06,766 [    INFO] [29/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-1j0tzjv_image.nwb: 2 issues
+2026-12-15 02:21:06,811 [    INFO] [30/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-11qxj7t_image.nwb: 2 issues
+2026-12-15 02:21:06,842 [    INFO] [31/46] sub-Rat332/sub-Rat332_ses-20220922T000000_obj-1vnvq86_image/d9c32c5e-cd4d-48b3-9e13-db1237f9cdfd_external_file_0.avi: OK
+2026-12-15 02:21:06,911 [    INFO] [32/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-wl3kex_image/5bb6f253-cc2a-4c2a-a45c-2d0caf3e7de3_external_file_0.avi: OK
+2026-12-15 02:21:06,944 [    INFO] [33/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-wl3kex_image.nwb: 2 issues
+2026-12-15 02:21:07,005 [    INFO] [34/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-rufbb4_image/0d726f8c-abe4-49d1-a9c8-3051391d53e8_external_file_0.avi: OK
+2026-12-15 02:21:07,081 [    INFO] [35/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-1il4fcc_image.nwb: 2 issues
+2026-12-15 02:21:07,141 [    INFO] [36/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-1n298b2_image/f5417e2e-56df-48c9-a762-97b040eeebb9_external_file_0.avi: OK
+2026-12-15 02:21:07,205 [    INFO] [37/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-1j0tzjv_image/a6f023a7-d247-4b8f-8954-9035c900dde7_external_file_0.avi: OK
+2026-12-15 02:21:07,269 [    INFO] [38/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-ocvr7w_image/cb4f1b31-e9fb-4853-a807-e1a8411e407b_external_file_0.avi: OK
+2026-12-15 02:21:07,332 [    INFO] [39/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-8w20wz_image/9d865e08-8098-4b05-8344-03f6d962cc8a_external_file_0.avi: OK
+2026-12-15 02:21:07,395 [    INFO] [40/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-1il4fcc_image/377f9148-fa74-4c0a-bb04-82836853aa6c_external_file_0.avi: OK
+2026-12-15 02:21:07,461 [    INFO] [41/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-nh21tz_image/6b3348e3-b1b6-4924-a4ef-9ae679859c3c_external_file_0.avi: OK
+2026-12-15 02:21:07,526 [    INFO] [42/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-1nzpgz3_image/29c9e644-d2c3-4bbf-860a-07d198701b6e_external_file_0.avi: OK
+2026-12-15 02:21:07,588 [    INFO] [43/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-11qxj7t_image/0d53869e-fafd-4f4d-a6b2-93df280fc4f6_external_file_0.avi: OK
+2026-12-15 02:21:07,653 [    INFO] [44/46] sub-Rat335/sub-Rat335_ses-20220926T000000_obj-1egiah6_image/c2e3e6a8-65f8-4948-8688-271e47892e14_external_file_0.avi: OK
+2026-12-15 02:21:07,716 [    INFO] [45/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-l5a7yv_image/fa33eced-2a98-44c7-bd98-8968eb8635eb_external_file_0.avi: OK
+2026-12-15 02:21:07,780 [    INFO] [46/46] sub-Rat335/sub-Rat335_ses-20220922T000000_obj-1fu2bxj_image/212ee4d2-2a1c-4fc7-8ce5-1d66f7e020e6_external_file_0.avi: OK
+2026-12-15 02:21:08,919 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 105
+By severity:
+  ERROR: 51
+  WARNING: 8
+  INFO: 46
+By validator:
+  nwbinspector: 59
+  dandi: 46
+By standard:
+  N/A: 59
+  DANDI-LAYOUT: 46
+2026-12-15 02:21:08,919 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.20.49Z-3930.log
+2026-12-15 02:21:09,555 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.21.09Z-12378.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
